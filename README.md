@@ -2,6 +2,10 @@
 
 > **Offline, zero-dependency pre-launch secret & hygiene scanner for developers, startups, and AI coding agents.**
 
+**Watch Demo Video (EN / ZH / JA Subtitles):** [https://youtu.be/tM_bBCJs74Q](https://youtu.be/tM_bBCJs74Q)  
+**Full 7-Module Pro Edition (Agensi):** [ShipCheck Pro on Agensi](https://www.agensi.io/skills/shipcheck-pro-offline-security-compliance-audit-kit) · [Creator Store](https://www.agensi.io/creators/maximilian-siegel)
+
+
 ShipCheck Lite runs 100% locally on Python 3.8+ standard library. Your source code never leaves your machine, requires zero external packages, incurs $0 API costs, and automatically redacts detected secrets before displaying results.
 
 ## Key Capabilities
@@ -68,4 +72,4 @@ MIT License. See [LICENSE.txt](LICENSE.txt).
 
 ---
 
-*Need full multi-language static vulnerability scanning (SQLi, RCE, XSS, weak crypto, TLS bypass, unsafe deserialization), open-source license/supply-chain auditing, Docker/CORS/Cookie hardening, non-destructive fix-pack generation, and offline HTML/Markdown/SARIF 2.1.0 executive reports? Those capabilities are available in the companion **ShipCheck Pro** edition.*
+*Need full multi-language static vulnerability scanning (SQLi, RCE, XSS, weak crypto, TLS bypass, unsafe deserialization), open-source license/supply-chain auditing, Docker/CORS/Cookie hardening, non-destructive fix-pack generation, and offline HTML/Markdown/SARIF 2.1.0 executive reports? Those capabilities are available in the companion [**ShipCheck Pro** on Agensi](https://www.agensi.io/skills/shipcheck-pro-offline-security-compliance-audit-kit) ([Creator Store](https://www.agensi.io/creators/maximilian-siegel)).*
