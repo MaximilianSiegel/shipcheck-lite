@@ -2,6 +2,10 @@
 
 > **100% 本地离线、零第三方依赖的代码上线前安全体检工具与 AI Agent Skill。**
 
+**演示视频（中英日三语字幕）：** [https://youtu.be/tM_bBCJs74Q](https://youtu.be/tM_bBCJs74Q)  
+**7 模块完整版（Agensi）：** [ShipCheck Pro 完整版](https://www.agensi.io/skills/shipcheck-pro-offline-security-compliance-audit-kit) · [创作者主页](https://www.agensi.io/creators/maximilian-siegel)
+
+
 ShipCheck Lite 仅使用 Python 3.8+ 标准库运行，源码全程不上云、无需额外安装依赖、零 API 费用，并会在所有输出中自动对检出密钥进行打码脱敏。
 
 ## 核心功能
@@ -51,4 +55,4 @@ Windows 用户可将 `python3` 替换为 `python`。
 
 ---
 
-*如果团队或外包交付需要 6 大多语言高危漏洞扫描（SQL 注入/命令注入/XSS/弱加密/关闭 TLS/反序列化与路径穿越）、GPL/AGPL 开源协议合规排雷、Docker/CORS/Cookie 配置审计、一键防呆修复模板，以及可发给甲方签字的离线 HTML 仪表盘 / PR Markdown / SARIF 2.1.0 报告，可进一步了解配套的 **ShipCheck Pro** 完整版。*
+*如果团队或外包交付需要 6 大多语言高危漏洞扫描（SQL 注入/命令注入/XSS/弱加密/关闭 TLS/反序列化与路径穿越）、GPL/AGPL 开源协议合规排雷、Docker/CORS/Cookie 配置审计、一键防呆修复模板，以及可发给甲方签字的离线 HTML 仪表盘 / PR Markdown / SARIF 2.1.0 报告，可进一步了解配套的 [**ShipCheck Pro** 完整版（Agensi）](https://www.agensi.io/skills/shipcheck-pro-offline-security-compliance-audit-kit)（[创作者主页](https://www.agensi.io/creators/maximilian-siegel)）。*
